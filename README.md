@@ -4,7 +4,7 @@ v8: includes four markets – Dom (default), Heinzels Wintermärchen (`index.htm
 
 Static site: `index.html` (single file, everything inlined: Three.js, textures, audio synthesis) + `.nojekyll` + `preview.png`.
 
-**Not published.** Planned repo e.g. `Yantao19941202/koeln-weihnachtsmarkt-3d`, only after the preview is approved:
+**Published:** https://yantao19941202.github.io/koeln-weihnachtsmarkt-3d/ (repo `Yantao19941202/koeln-weihnachtsmarkt-3d`, branch `main`, root):
 ```bash
 # (do not run before approval)
 git init && git add . && git commit -m "v5"
@@ -18,5 +18,4 @@ Before publishing:
 
 ## v5.1 (09.12.2026)
 - This folder now contains the v5.1 build plus `impressum.html`, `datenschutz.html` and `CREDITS.md`.
-- The Impressum and Datenschutz pages are **templates** with [placeholders]. Fill them in before publishing.
 - The tip button is hidden until `tip.url` is set in `src/config.js` (see `TIP-v5.1.md`).
