@@ -1,21 +1,12 @@
 # Kölner Weihnachtsmarkt 3D – GitHub Pages folder
 
-v8: includes four markets – Dom (default), Heinzels Wintermärchen (`index.html?market=heinzel`), Markt der Engel (`index.html?market=engel`) and Hafen-Weihnachtsmarkt am Schokoladenmuseum (`index.html?market=hafen`).
+v8.2 (12.12.2026): includes five open markets – Dom (default), Heinzels Wintermärchen (`index.html?market=heinzel`), Markt der Engel (`index.html?market=engel`), Nikolausdorf am Rudolfplatz (`index.html?market=nikolausdorf`) and Hafen-Weihnachtsmarkt am Schokoladenmuseum (`index.html?market=hafen`). Three further markets (Stadtgarten, Nippes, Köln-West) are listed as vote-only on the landing page.
 
-Static site: `index.html` (single file, everything inlined: Three.js, textures, audio synthesis) + `.nojekyll` + `preview.png`.
+Static site: `index.html` (single file, everything inlined: Three.js, textures, audio synthesis), `impressum.html`, `datenschutz.html`, `CREDITS.md`, `og-image.jpg`, `preview.png`, and `.nojekyll`.
 
-**Published:** https://yantao19941202.github.io/koeln-weihnachtsmarkt-3d/ (repo `Yantao19941202/koeln-weihnachtsmarkt-3d`, branch `main`, root):
-```bash
-# (do not run before approval)
-git init && git add . && git commit -m "v5"
-git branch -M main && git remote add origin git@github.com:Yantao19941202/koeln-weihnachtsmarkt-3d.git && git push -u origin main
-# GitHub → Settings → Pages → Deploy from branch → main / (root)
-```
-Before publishing:
-1. `src/config.js` → `goatcounter.code` = your GoatCounter site code (else analytics/votes stay local only), rebuild with `tools/pages.sh`.
-2. Multiplayer: Supabase is not set up, so the public page runs in single-player mode. Chat and the photo wall stay hidden/offline until `CONFIG.multiplayer.supabase` is filled in (see `MULTIPLAYER-v5.md`).
-3. Fan project, not affiliated with the market organisers; the prices in the game are illustrative.
+**Published:** https://yantao19941202.github.io/koeln-weihnachtsmarkt-3d/ (repo `Yantao19941202/koeln-weihnachtsmarkt-3d`, branch `main`, root).
 
-## v5.1 (09.12.2026)
-- This folder now contains the v5.1 build plus `impressum.html`, `datenschutz.html` and `CREDITS.md`.
-- The tip button is hidden until `tip.url` is set in `src/config.js` (see `TIP-v5.1.md`).
+Notes:
+1. Analytics & votes: GoatCounter (`koeln-xmas-3d.goatcounter.com`, cookieless) is configured in `src/config.js` and documented in `datenschutz.html` and `CREDITS.md`. Local `file://`, localhost/private IPs, `?qa`, `?nolanding`, automated browsers, and `localStorage.skipgc` are excluded from counting.
+2. Multiplayer: Supabase is not set up, so the public page runs in single-player mode. Chat and the photo wall stay hidden/offline until `CONFIG.multiplayer.supabase` is filled in.
+3. Fan project, not affiliated with the market organisers; prices in the game are illustrative.

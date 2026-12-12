@@ -34,7 +34,7 @@
 ## Optionale externe Dienste (nicht eingebettet)
 | Dienst | Zweck | Status |
 |---|---|---|
-| GoatCounter | Seitenaufrufe und „Will ich sehen“-Stimmen | Platzhalter `REPLACE_ME` – noch nicht eingerichtet |
+| GoatCounter | Seitenaufrufe und „Will ich sehen“-Stimmen | eingerichtet – Site-Code `koeln-xmas-3d`; cookielos, siehe Datenschutz |
 | Supabase | Mehrspieler, Chat, Fotowand | Stub – noch nicht eingerichtet |
 
 Build-Werkzeug (nicht ausgeliefert): esbuild (MIT).
