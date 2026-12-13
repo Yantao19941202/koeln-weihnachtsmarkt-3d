@@ -29,12 +29,14 @@
 | Musik (5 Lieder an der Bühne) | Jingle Bells (1857), We Wish You a Merry Christmas (trad.), Stille Nacht (1818), O Tannenbaum (1824), Deck the Halls (trad.) | gemeinfrei; live per Web Audio synthetisiert, keine Tonaufnahmen |
 | Geräusche | per Web Audio synthetisiert | eigenes Werk |
 | Schriften | Georgia, system-ui, Arial Rounded MT Bold (Fallback) | Systemschriften des Geräts, nichts eingebettet oder weitergegeben |
+| v8.4 Glühwein-Hütten reduziert: Dom 1/28/51/118, Engel 19 und Hafen 3111 erscheinen im Spiel als generische Stände (Heiße Maronen, Belgische Waffeln, Poffertjes, Kakao & Kaffee, Mandeln & Nüsse); Heinzels Eisbär/Stapelhaus/Eule bieten Kakao bzw. Kölsch statt Glühwein. Reine Spielgestaltung – keine Aussage über die tatsächlichen Aussteller | eigenes Werk |
+| v8.4 Zimtschnecken (Dom, Stand 54): selbst modellierte runde Hefeschnecken mit Zimtspirale (Low-Poly) | eigenes Werk |
 | Fotos in `ref/` (Marktplan, Wikimedia-Commons-Fotos, Tassenfoto) | nur als Arbeitsreferenz | **nicht** in der Website enthalten |
 
 ## Optionale externe Dienste (nicht eingebettet)
 | Dienst | Zweck | Status |
 |---|---|---|
 | GoatCounter | Seitenaufrufe und „Will ich sehen“-Stimmen | eingerichtet – Site-Code `koeln-xmas-3d`; cookielos, siehe Datenschutz |
-| Supabase | Mehrspieler, Chat, Fotowand | Stub – noch nicht eingerichtet |
+| Supabase (Realtime) | Mehrspieler, Chat, Fotowand (Live-Weitergabe, keine Speicherung) | aktiv – siehe Datenschutz 6 |
 
 Build-Werkzeug (nicht ausgeliefert): esbuild (MIT).
